@@ -31,7 +31,7 @@
     "style-loader": "^3.3.4"
   },
   "keywords": [],
-  "author": "",
+  "author": "ayush",
   "license": "MIT",
   "dependencies": {
     "@emotion/react": "^11.11.4",
